@@ -1,0 +1,101 @@
+﻿kode,nama,alamat,keterangan,C1,C2,C3,C4,C5,C6,C7,C8
+S001,"Depot Aqua Bojongsari","Wil. Bojongsari, Depok","Merek Aqua - Mata air pegunungan (Danone) | Harga galon Rp21.500 | pH 7.4 | TDS 120ppm",5,3,3,4,4,4,5,5
+S002,"Depot VIT Pancoran Mas","Wil. Pancoran Mas, Depok","Merek VIT - Ozonisasi terkontrol (Danone) | Harga galon Rp17.000 | pH 7.3 | TDS 130ppm",5,4,3,4,2,4,5,4
+S003,"Depot VIT Sukmajaya","Wil. Sukmajaya, Depok","Merek VIT - Ozonisasi terkontrol (Danone) | Harga galon Rp16.500 | pH 7.3 | TDS 130ppm",5,4,3,4,2,4,4,4
+S004,"Depot Crystalline Bojongsari","Wil. Bojongsari, Depok","Merek Crystalline - Mata air pegunungan pH8 (OT Group) | Harga galon Rp16.500 | pH 8.0 | TDS 110ppm",5,3,3,4,2,3,4,4
+S005,"Depot Club Limo","Wil. Limo, Depok","Merek Club - Filtrasi higienis (Indofood) | Harga galon Rp15.500 | pH 7.2 | TDS 140ppm",5,4,4,3,2,5,4,3
+S006,"Depot Pristine 8.6+ Cinere","Wil. Cinere, Depok","Merek Pristine 8.6+ - Air alkali ionized (Super Wahana) | Harga galon Rp26.500 | pH 8.6 | TDS 90ppm",4,2,3,4,5,3,3,4
+S007,"Depot Aqua Cimanggis","Wil. Cimanggis, Depok","Merek Aqua - Mata air pegunungan (Danone) | Harga galon Rp20.500 | pH 7.4 | TDS 120ppm",5,3,3,4,3,5,5,5
+S008,"Depot Crystalline Cipayung","Wil. Cipayung, Depok","Merek Crystalline - Mata air pegunungan pH8 (OT Group) | Harga galon Rp16.000 | pH 8.0 | TDS 110ppm",5,3,3,4,2,5,3,4
+S009,"Depot Prima Cilodong","Wil. Cilodong, Depok","Merek Prima - Depot lokal isi ulang | Harga galon Rp14.500 | pH 7.1 | TDS 160ppm",5,5,4,3,1,4,2,3
+S010,"Depot Club Margonda","Wil. Margonda, Depok","Merek Club - Filtrasi higienis (Indofood) | Harga galon Rp16.000 | pH 7.2 | TDS 140ppm",5,4,4,3,2,4,4,3
+S011,"Depot Cleo Tapos","Wil. Tapos, Depok","Merek Cleo - Hyperfiltrasi/nano filter (Tanobel) | Harga galon Rp18.000 | pH 7.0 | TDS 10ppm",5,1,1,4,2,4,5,4
+S012,"Depot Le Minerale Beji","Wil. Beji, Depok","Merek Le Minerale - Mata air pegunungan. mineral tinggi | Harga galon Rp19.000 | pH 7.6 | TDS 180ppm",5,3,4,5,3,5,5,5
+S013,"Depot VIT Pancoran Mas 2","Wil. Pancoran Mas, Depok","Merek VIT - Ozonisasi terkontrol (Danone) | Harga galon Rp17.000 | pH 7.3 | TDS 130ppm",5,4,3,4,2,4,5,4
+S014,"Depot Cleo Cilodong","Wil. Cilodong, Depok","Merek Cleo - Hyperfiltrasi/nano filter (Tanobel) | Harga galon Rp17.000 | pH 7.0 | TDS 10ppm",5,1,1,4,2,3,5,4
+S015,"Depot Pristine Beji","Wil. Beji, Depok","Merek Pristine - Air mineral alkali | Harga galon Rp24.000 | pH 7.8 | TDS 95ppm",5,2,3,4,4,2,2,4
+S016,"Depot Crystalline Sukmajaya","Wil. Sukmajaya, Depok","Merek Crystalline - Mata air pegunungan pH8 (OT Group) | Harga galon Rp16.000 | pH 8.0 | TDS 110ppm",5,3,3,4,2,4,3,4
+S017,"Depot Cleo Rangkapan Jaya","Wil. Rangkapan Jaya, Depok","Merek Cleo - Hyperfiltrasi/nano filter (Tanobel) | Harga galon Rp18.500 | pH 7.0 | TDS 10ppm",5,1,1,4,3,5,5,4
+S018,"Depot Aqua Pancoran Mas","Wil. Pancoran Mas, Depok","Merek Aqua - Mata air pegunungan (Danone) | Harga galon Rp19.500 | pH 7.4 | TDS 120ppm",5,3,3,4,3,4,5,5
+S019,"Depot Le Minerale Bojongsari","Wil. Bojongsari, Depok","Merek Le Minerale - Mata air pegunungan. mineral tinggi | Harga galon Rp18.500 | pH 7.6 | TDS 180ppm",5,3,4,5,3,5,5,5
+S020,"Depot Pristine Sawangan","Wil. Sawangan, Depok","Merek Pristine - Air mineral alkali | Harga galon Rp25.000 | pH 7.8 | TDS 95ppm",5,2,3,4,4,3,3,4
+S021,"Depot Le Minerale Depok","Wil. Depok, Depok","Merek Le Minerale - Mata air pegunungan. mineral tinggi | Harga galon Rp18.000 | pH 7.6 | TDS 180ppm",5,3,4,5,2,4,4,5
+S022,"Depot Aqua Sawangan","Wil. Sawangan, Depok","Merek Aqua - Mata air pegunungan (Danone) | Harga galon Rp20.000 | pH 7.4 | TDS 120ppm",5,3,3,4,3,5,5,5
+S023,"Depot Le Minerale Limo","Wil. Limo, Depok","Merek Le Minerale - Mata air pegunungan. mineral tinggi | Harga galon Rp19.000 | pH 7.6 | TDS 180ppm",5,3,4,5,3,5,5,5
+S024,"Depot Le Minerale Beji 2","Wil. Beji, Depok","Merek Le Minerale - Mata air pegunungan. mineral tinggi | Harga galon Rp19.500 | pH 7.6 | TDS 180ppm",5,3,4,5,3,5,5,5
+S025,"Depot Cleo Cimanggis","Wil. Cimanggis, Depok","Merek Cleo - Hyperfiltrasi/nano filter (Tanobel) | Harga galon Rp18.000 | pH 7.0 | TDS 10ppm",5,1,1,4,2,4,4,4
+S026,"Depot Club Tapos","Wil. Tapos, Depok","Merek Club - Filtrasi higienis (Indofood) | Harga galon Rp15.500 | pH 7.2 | TDS 140ppm",5,4,4,3,2,3,4,3
+S027,"Depot Equil Cimanggis","Wil. Cimanggis, Depok","Merek Equil - Mata air Gunung Salak. premium | Harga galon Rp51.000 | pH 7.5 | TDS 200ppm",5,2,5,5,5,3,2,5
+S028,"Depot Ades Depok","Wil. Depok, Depok","Merek Ades - Multi-step filtration (Coca-Cola) | Harga galon Rp19.000 | pH 7.2 | TDS 150ppm",5,4,4,4,3,4,4,4
+S029,"Depot Crystalline Bojongsari 2","Wil. Bojongsari, Depok","Merek Crystalline - Mata air pegunungan pH8 (OT Group) | Harga galon Rp18.000 | pH 8.0 | TDS 110ppm",5,3,3,4,2,5,4,4
+S030,"Depot Pristine 8.6+ Margonda","Wil. Margonda, Depok","Merek Pristine 8.6+ - Air alkali ionized (Super Wahana) | Harga galon Rp25.000 | pH 8.6 | TDS 90ppm",4,2,3,4,4,4,4,4
+S031,"Depot Nestle Pure Life Tapos","Wil. Tapos, Depok","Merek Nestle Pure Life - Multiple micro filtration | Harga galon Rp22.000 | pH 7.3 | TDS 100ppm",5,2,3,4,4,3,5,5
+S032,"Depot Aqua Cilodong","Wil. Cilodong, Depok","Merek Aqua - Mata air pegunungan (Danone) | Harga galon Rp20.000 | pH 7.4 | TDS 120ppm",5,3,3,4,3,5,5,5
+S033,"Depot Cleo Rangkapan Jaya 2","Wil. Rangkapan Jaya, Depok","Merek Cleo - Hyperfiltrasi/nano filter (Tanobel) | Harga galon Rp19.500 | pH 7.0 | TDS 10ppm",5,1,1,4,3,5,5,4
+S034,"Depot Nestle Pure Life Bojongsari","Wil. Bojongsari, Depok","Merek Nestle Pure Life - Multiple micro filtration | Harga galon Rp22.000 | pH 7.3 | TDS 100ppm",5,2,3,4,4,3,3,5
+S035,"Depot Total8+ Bojongsari","Wil. Bojongsari, Depok","Merek Total8+ - Air alkali | Harga galon Rp24.500 | pH 8.2 | TDS 85ppm",4,3,3,4,4,3,2,3
+S036,"Depot Pristine Depok","Wil. Depok, Depok","Merek Pristine - Air mineral alkali | Harga galon Rp24.000 | pH 7.8 | TDS 95ppm",5,2,3,4,4,3,3,4
+S037,"Depot Aqua Sukmajaya","Wil. Sukmajaya, Depok","Merek Aqua - Mata air pegunungan (Danone) | Harga galon Rp19.500 | pH 7.4 | TDS 120ppm",5,3,3,4,3,5,4,5
+S038,"Depot Ades Beji","Wil. Beji, Depok","Merek Ades - Multi-step filtration (Coca-Cola) | Harga galon Rp18.000 | pH 7.2 | TDS 150ppm",5,4,4,4,2,5,3,4
+S039,"Depot Pristine 8.6+ Depok","Wil. Depok, Depok","Merek Pristine 8.6+ - Air alkali ionized (Super Wahana) | Harga galon Rp25.000 | pH 8.6 | TDS 90ppm",4,2,3,4,4,2,4,4
+S040,"Depot Club Sukmajaya","Wil. Sukmajaya, Depok","Merek Club - Filtrasi higienis (Indofood) | Harga galon Rp14.500 | pH 7.2 | TDS 140ppm",5,4,4,3,1,4,3,3
+S041,"Depot Crystalline Cinere","Wil. Cinere, Depok","Merek Crystalline - Mata air pegunungan pH8 (OT Group) | Harga galon Rp15.500 | pH 8.0 | TDS 110ppm",5,3,3,4,2,5,4,4
+S042,"Depot Ades Sukmajaya","Wil. Sukmajaya, Depok","Merek Ades - Multi-step filtration (Coca-Cola) | Harga galon Rp17.500 | pH 7.2 | TDS 150ppm",5,4,4,4,2,4,3,4
+S043,"Depot Prima Cilodong 2","Wil. Cilodong, Depok","Merek Prima - Depot lokal isi ulang | Harga galon Rp13.000 | pH 7.1 | TDS 160ppm",5,5,4,3,1,5,3,3
+S044,"Depot Le Minerale Pancoran Mas","Wil. Pancoran Mas, Depok","Merek Le Minerale - Mata air pegunungan. mineral tinggi | Harga galon Rp18.000 | pH 7.6 | TDS 180ppm",5,3,4,5,2,5,4,5
+S045,"Depot Pristine 8.6+ Rangkapan Jaya","Wil. Rangkapan Jaya, Depok","Merek Pristine 8.6+ - Air alkali ionized (Super Wahana) | Harga galon Rp26.500 | pH 8.6 | TDS 90ppm",4,2,3,4,5,3,4,4
+S046,"Depot Amidis Depok","Wil. Depok, Depok","Merek Amidis - Air distilasi murni TDS 0 | Harga galon Rp22.500 | pH 7.0 | TDS 0ppm",5,1,1,3,4,4,3,4
+S047,"Depot Perfect 9.5+ Sukmajaya","Wil. Sukmajaya, Depok","Merek Perfect 9.5+ - Air alkali pH9.5 | Harga galon Rp27.000 | pH 9.5 | TDS 80ppm",2,2,2,4,5,2,4,3
+S048,"Depot Crystalline Limo","Wil. Limo, Depok","Merek Crystalline - Mata air pegunungan pH8 (OT Group) | Harga galon Rp16.500 | pH 8.0 | TDS 110ppm",5,3,3,4,2,4,3,4
+S049,"Depot Total8+ Tapos","Wil. Tapos, Depok","Merek Total8+ - Air alkali | Harga galon Rp24.000 | pH 8.2 | TDS 85ppm",4,3,3,4,4,4,3,3
+S050,"Depot Equil Bojongsari","Wil. Bojongsari, Depok","Merek Equil - Mata air Gunung Salak. premium | Harga galon Rp49.000 | pH 7.5 | TDS 200ppm",5,2,5,5,5,1,1,5
+S051,"Depot Ades Cipayung","Wil. Cipayung, Depok","Merek Ades - Multi-step filtration (Coca-Cola) | Harga galon Rp19.500 | pH 7.2 | TDS 150ppm",5,4,4,4,3,3,4,4
+S052,"Depot Aqua Rangkapan Jaya","Wil. Rangkapan Jaya, Depok","Merek Aqua - Mata air pegunungan (Danone) | Harga galon Rp21.500 | pH 7.4 | TDS 120ppm",5,3,3,4,4,4,5,5
+S053,"Depot Total8+ Cinere","Wil. Cinere, Depok","Merek Total8+ - Air alkali | Harga galon Rp22.500 | pH 8.2 | TDS 85ppm",4,3,3,4,4,3,3,3
+S054,"Depot VIT Cimanggis","Wil. Cimanggis, Depok","Merek VIT - Ozonisasi terkontrol (Danone) | Harga galon Rp16.000 | pH 7.3 | TDS 130ppm",5,4,3,4,2,4,5,4
+S055,"Depot Le Minerale Sukmajaya","Wil. Sukmajaya, Depok","Merek Le Minerale - Mata air pegunungan. mineral tinggi | Harga galon Rp18.000 | pH 7.6 | TDS 180ppm",5,3,4,5,2,4,5,5
+S056,"Depot Aqua Margonda","Wil. Margonda, Depok","Merek Aqua - Mata air pegunungan (Danone) | Harga galon Rp21.000 | pH 7.4 | TDS 120ppm",5,3,3,4,3,4,5,5
+S057,"Depot Perfect 9.5+ Pancoran Mas","Wil. Pancoran Mas, Depok","Merek Perfect 9.5+ - Air alkali pH9.5 | Harga galon Rp28.500 | pH 9.5 | TDS 80ppm",2,2,2,4,5,2,2,3
+S058,"Depot Prima Cilodong 3","Wil. Cilodong, Depok","Merek Prima - Depot lokal isi ulang | Harga galon Rp15.500 | pH 7.1 | TDS 160ppm",5,5,4,3,2,5,2,3
+S059,"Depot Cleo Pancoran Mas","Wil. Pancoran Mas, Depok","Merek Cleo - Hyperfiltrasi/nano filter (Tanobel) | Harga galon Rp19.000 | pH 7.0 | TDS 10ppm",5,1,1,4,3,3,5,4
+S060,"Depot Le Minerale Bojongsari 2","Wil. Bojongsari, Depok","Merek Le Minerale - Mata air pegunungan. mineral tinggi | Harga galon Rp20.000 | pH 7.6 | TDS 180ppm",5,3,4,5,3,5,5,5
+S061,"Depot Ades Pancoran Mas","Wil. Pancoran Mas, Depok","Merek Ades - Multi-step filtration (Coca-Cola) | Harga galon Rp19.500 | pH 7.2 | TDS 150ppm",5,4,4,4,3,4,4,4
+S062,"Depot Ades Limo","Wil. Limo, Depok","Merek Ades - Multi-step filtration (Coca-Cola) | Harga galon Rp19.500 | pH 7.2 | TDS 150ppm",5,4,4,4,3,5,4,4
+S063,"Depot Total8+ Pancoran Mas","Wil. Pancoran Mas, Depok","Merek Total8+ - Air alkali | Harga galon Rp24.500 | pH 8.2 | TDS 85ppm",4,3,3,4,4,3,4,3
+S064,"Depot Nestle Pure Life Depok","Wil. Depok, Depok","Merek Nestle Pure Life - Multiple micro filtration | Harga galon Rp23.500 | pH 7.3 | TDS 100ppm",5,2,3,4,4,2,4,5
+S065,"Depot Aqua Limo","Wil. Limo, Depok","Merek Aqua - Mata air pegunungan (Danone) | Harga galon Rp19.500 | pH 7.4 | TDS 120ppm",5,3,3,4,3,5,5,5
+S066,"Depot Amidis Rangkapan Jaya","Wil. Rangkapan Jaya, Depok","Merek Amidis - Air distilasi murni TDS 0 | Harga galon Rp21.000 | pH 7.0 | TDS 0ppm",5,1,1,3,3,2,3,4
+S067,"Depot Nestle Pure Life Bojongsari 2","Wil. Bojongsari, Depok","Merek Nestle Pure Life - Multiple micro filtration | Harga galon Rp22.000 | pH 7.3 | TDS 100ppm",5,2,3,4,4,3,5,5
+S068,"Depot Equil Cinere","Wil. Cinere, Depok","Merek Equil - Mata air Gunung Salak. premium | Harga galon Rp49.500 | pH 7.5 | TDS 200ppm",5,2,5,5,5,3,2,5
+S069,"Depot Club Pancoran Mas","Wil. Pancoran Mas, Depok","Merek Club - Filtrasi higienis (Indofood) | Harga galon Rp16.000 | pH 7.2 | TDS 140ppm",5,4,4,3,2,5,4,3
+S070,"Depot Crystalline Sawangan","Wil. Sawangan, Depok","Merek Crystalline - Mata air pegunungan pH8 (OT Group) | Harga galon Rp18.000 | pH 8.0 | TDS 110ppm",5,3,3,4,2,4,5,4
+S071,"Depot Ades Cimanggis","Wil. Cimanggis, Depok","Merek Ades - Multi-step filtration (Coca-Cola) | Harga galon Rp17.500 | pH 7.2 | TDS 150ppm",5,4,4,4,2,5,3,4
+S072,"Depot VIT Cinere","Wil. Cinere, Depok","Merek VIT - Ozonisasi terkontrol (Danone) | Harga galon Rp16.000 | pH 7.3 | TDS 130ppm",5,4,3,4,2,3,4,4
+S073,"Depot Cleo Pancoran Mas 2","Wil. Pancoran Mas, Depok","Merek Cleo - Hyperfiltrasi/nano filter (Tanobel) | Harga galon Rp19.500 | pH 7.0 | TDS 10ppm",5,1,1,4,3,3,5,4
+S074,"Depot Pristine 8.6+ Beji","Wil. Beji, Depok","Merek Pristine 8.6+ - Air alkali ionized (Super Wahana) | Harga galon Rp25.000 | pH 8.6 | TDS 90ppm",4,2,3,4,4,4,5,4
+S075,"Depot Prima Cilodong 4","Wil. Cilodong, Depok","Merek Prima - Depot lokal isi ulang | Harga galon Rp14.500 | pH 7.1 | TDS 160ppm",5,5,4,3,1,3,4,3
+S076,"Depot Le Minerale Margonda","Wil. Margonda, Depok","Merek Le Minerale - Mata air pegunungan. mineral tinggi | Harga galon Rp18.500 | pH 7.6 | TDS 180ppm",5,3,4,5,3,5,5,5
+S077,"Depot Pristine Cilodong","Wil. Cilodong, Depok","Merek Pristine - Air mineral alkali | Harga galon Rp25.500 | pH 7.8 | TDS 95ppm",5,2,3,4,5,3,4,4
+S078,"Depot Club Sawangan","Wil. Sawangan, Depok","Merek Club - Filtrasi higienis (Indofood) | Harga galon Rp16.500 | pH 7.2 | TDS 140ppm",5,4,4,3,2,5,5,3
+S079,"Depot Perfect 9.5+ Cipayung","Wil. Cipayung, Depok","Merek Perfect 9.5+ - Air alkali pH9.5 | Harga galon Rp26.000 | pH 9.5 | TDS 80ppm",2,2,2,4,5,3,2,3
+S080,"Depot Crystalline Cinere 2","Wil. Cinere, Depok","Merek Crystalline - Mata air pegunungan pH8 (OT Group) | Harga galon Rp17.500 | pH 8.0 | TDS 110ppm",5,3,3,4,2,5,4,4
+S081,"Depot Pristine 8.6+ Pancoran Mas","Wil. Pancoran Mas, Depok","Merek Pristine 8.6+ - Air alkali ionized (Super Wahana) | Harga galon Rp24.000 | pH 8.6 | TDS 90ppm",4,2,3,4,4,2,4,4
+S082,"Depot Amidis Depok 2","Wil. Depok, Depok","Merek Amidis - Air distilasi murni TDS 0 | Harga galon Rp22.500 | pH 7.0 | TDS 0ppm",5,1,1,3,4,4,2,4
+S083,"Depot Aqua Sawangan 2","Wil. Sawangan, Depok","Merek Aqua - Mata air pegunungan (Danone) | Harga galon Rp19.500 | pH 7.4 | TDS 120ppm",5,3,3,4,3,4,5,5
+S084,"Depot Prima Cipayung","Wil. Cipayung, Depok","Merek Prima - Depot lokal isi ulang | Harga galon Rp15.500 | pH 7.1 | TDS 160ppm",5,5,4,3,2,3,2,3
+S085,"Depot Equil Cilodong","Wil. Cilodong, Depok","Merek Equil - Mata air Gunung Salak. premium | Harga galon Rp51.000 | pH 7.5 | TDS 200ppm",5,2,5,5,5,1,2,5
+S086,"Depot VIT Rangkapan Jaya","Wil. Rangkapan Jaya, Depok","Merek VIT - Ozonisasi terkontrol (Danone) | Harga galon Rp17.000 | pH 7.3 | TDS 130ppm",5,4,3,4,2,5,5,4
+S087,"Depot Perfect 9.5+ Bojongsari","Wil. Bojongsari, Depok","Merek Perfect 9.5+ - Air alkali pH9.5 | Harga galon Rp26.500 | pH 9.5 | TDS 80ppm",2,2,2,4,5,1,3,3
+S088,"Depot Prima Cilodong 5","Wil. Cilodong, Depok","Merek Prima - Depot lokal isi ulang | Harga galon Rp15.500 | pH 7.1 | TDS 160ppm",5,5,4,3,2,5,3,3
+S089,"Depot Le Minerale Limo 2","Wil. Limo, Depok","Merek Le Minerale - Mata air pegunungan. mineral tinggi | Harga galon Rp19.000 | pH 7.6 | TDS 180ppm",5,3,4,5,3,5,5,5
+S090,"Depot VIT Cinere 2","Wil. Cinere, Depok","Merek VIT - Ozonisasi terkontrol (Danone) | Harga galon Rp17.500 | pH 7.3 | TDS 130ppm",5,4,3,4,2,4,5,4
+S091,"Depot Aqua Cimanggis 2","Wil. Cimanggis, Depok","Merek Aqua - Mata air pegunungan (Danone) | Harga galon Rp21.500 | pH 7.4 | TDS 120ppm",5,3,3,4,4,5,4,5
+S092,"Depot Crystalline Depok","Wil. Depok, Depok","Merek Crystalline - Mata air pegunungan pH8 (OT Group) | Harga galon Rp18.000 | pH 8.0 | TDS 110ppm",5,3,3,4,2,5,5,4
+S093,"Depot Cleo Beji","Wil. Beji, Depok","Merek Cleo - Hyperfiltrasi/nano filter (Tanobel) | Harga galon Rp17.500 | pH 7.0 | TDS 10ppm",5,1,1,4,2,4,4,4
+S094,"Depot Club Margonda 2","Wil. Margonda, Depok","Merek Club - Filtrasi higienis (Indofood) | Harga galon Rp14.500 | pH 7.2 | TDS 140ppm",5,4,4,3,1,3,4,3
+S095,"Depot Nestle Pure Life Pancoran Mas","Wil. Pancoran Mas, Depok","Merek Nestle Pure Life - Multiple micro filtration | Harga galon Rp21.500 | pH 7.3 | TDS 100ppm",5,2,3,4,4,3,4,5
+S096,"Depot Crystalline Cilodong","Wil. Cilodong, Depok","Merek Crystalline - Mata air pegunungan pH8 (OT Group) | Harga galon Rp18.000 | pH 8.0 | TDS 110ppm",5,3,3,4,2,4,4,4
+S097,"Depot Aqua Bojongsari 2","Wil. Bojongsari, Depok","Merek Aqua - Mata air pegunungan (Danone) | Harga galon Rp21.000 | pH 7.4 | TDS 120ppm",5,3,3,4,3,5,5,5
+S098,"Depot Nestle Pure Life Tapos 2","Wil. Tapos, Depok","Merek Nestle Pure Life - Multiple micro filtration | Harga galon Rp22.500 | pH 7.3 | TDS 100ppm",5,2,3,4,4,3,4,5
+S099,"Depot Crystalline Margonda","Wil. Margonda, Depok","Merek Crystalline - Mata air pegunungan pH8 (OT Group) | Harga galon Rp17.500 | pH 8.0 | TDS 110ppm",5,3,3,4,2,4,4,4
+S100,"Depot Amidis Depok 3","Wil. Depok, Depok","Merek Amidis - Air distilasi murni TDS 0 | Harga galon Rp22.000 | pH 7.0 | TDS 0ppm",5,1,1,3,4,3,4,4

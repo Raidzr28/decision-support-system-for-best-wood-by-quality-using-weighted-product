@@ -1,0 +1,15 @@
+# Kredensial database (salin dari config/database.example.php)
+config/database.php
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Log & sampah lokal
+*.log
+graphify-out/
